@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayPalm | Transfer to Bank</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../fonts/css/all.css">
+<link rel="stylesheet" href="/css-styles/to-bank.css">
+</head>
+
+<body>
+
+    <div class="transfer-page">
+
+        <header class="transfer-header">
+            <a href="dashboard.html" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+            </a>
+
+            <a href="dashboard.html" class="logo">Pay<span>Palm.</span></a>
+
+            <a href="#" class="help-button">
+                <i class="fas fa-headset"></i>
+                <span>Help</span>
+            </a>
+        </header>
+
+        <main class="transfer-container">
+
+            <div class="page-heading">
+                <span class="heading-icon">
+                    <i class="fas fa-building-columns"></i>
+                </span>
+
+                <h1>Transfer to Bank</h1>
+                <p>Send money securely to any Nigerian bank account.</p>
+            </div>
+
+            <div class="transfer-layout">
+
+                <section class="transfer-form-card">
+
+                    <div class="form-heading">
+                        <h2>Transfer Details</h2>
+                        <p>Enter the recipient's bank information below.</p>
+                    </div>
+
+                    <form action="#" method="post">
+
+                        <div class="form-group">
+                            <label for="bank">Select Bank</label>
+
+                            <div class="input-wrapper">
+                                <i class="fas fa-building-columns"></i>
+
+                                <select id="bank" name="bank" required>
+                                    <option value="">Choose recipient's bank</option>
+                                    <option value="access">Access Bank</option>
+                                    <option value="gtb">GTBank</option>
+                                    <option value="first">First Bank</option>
+                                    <option value="uba">United Bank for Africa</option>
+                                    <option value="zenith">Zenith Bank</option>
+                                    <option value="opay">OPay</option>
+                                    <option value="palmpay">PalmPay</option>
+                                    <option value="fcmb">FCMB</option>
+                                    <option value="fidelity">Fidelity Bank</option>
+                                    <option value="union">Union Bank</option>
+                                    <option value="sterling">Sterling Bank</option>
+                                    <option value="wema">Wema Bank</option>
+                                    <option value="polaris">Polaris Bank</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="account">Account Number</label>
+
+                            <div class="input-wrapper">
+                                <i class="fas fa-hashtag"></i>
+
+                                <input
+                                    type="text"
+                                    id="account"
+                                    name="account"
+                                    placeholder="Enter 10-digit account number"
+                                    inputmode="numeric"
+                                    maxlength="10"
+                                    pattern="[0-9]{10}"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div class="account-name">
+                            <div class="verified-icon">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+
+                            <div>
+                                <p>Recipient Account Name</p>
+                                <span>Account name will appear after verification.</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="amount">Amount</label>
+
+                            <div class="input-wrapper amount-input">
+                                <span class="currency">₦</span>
+
+                                <input
+                                    type="number"
+                                    id="amount"
+                                    name="amount"
+                                    placeholder="0.00"
+                                    min="1"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="narration">Narration <span>(Optional)</span></label>
+
+                            <div class="input-wrapper">
+                                <i class="fas fa-pen"></i>
+
+                                <input
+                                    type="text"
+                                    id="narration"
+                                    name="narration"
+                                    placeholder="What is this transfer for?"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="transfer-notice">
+                            <i class="fas fa-shield-halved"></i>
+                            <p>Your transfers are protected with PayPalm security.</p>
+                        </div>
+
+                        <button type="submit" class="continue-button">
+                            Continue <i class="fas fa-arrow-right"></i>
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <aside class="transfer-sidebar">
+
+                    <div class="balance-box">
+                        <p>Available Balance</p>
+                        <h2>₦250,000.00</h2>
+                        <span>PayPalm Wallet</span>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-circle-info"></i>
+                        </div>
+
+                        <h3>Before you transfer</h3>
+
+                        <ul>
+                            <li>Make sure the account number is correct.</li>
+                            <li>Confirm the recipient's name before sending.</li>
+                            <li>Check your transfer amount carefully.</li>
+                        </ul>
+                    </div>
+
+                    <div class="support-card">
+                        <i class="fas fa-headset"></i>
+
+                        <div>
+                            <h3>Need assistance?</h3>
+                            <p>Our support team is available to help.</p>
+                            <a href="#">Contact Support <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                </aside>
+
+            </div>
+
+            <footer class="page-footer">
+                <p>© 2026 PayPalm. Simple banking. Smarter living.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
