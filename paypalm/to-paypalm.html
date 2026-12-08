@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayPalm | To PayPalm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../fonts/css/all.css">
+    <link rel="stylesheet" href="../css-styles/to-paypalm.css">
+</head>
+<body>
+
+    <div class="transfer-page">
+        <header class="transfer-header">
+            <a href="dashboard.html" class="back-button"><i class="fas fa-arrow-left"></i></a>
+            <a href="dashboard.html" class="logo">Pay<span>Palm.</span></a>
+            <a href="#" class="help-button"><i class="fas fa-headset"></i><span>Help</span></a>
+        </header>
+
+        <main class="transfer-container">
+            <div class="page-heading">
+                <span class="heading-icon"><i class="fas fa-user-friends"></i></span>
+                <h1>Transfer to PayPalm</h1>
+                <p>Send money instantly to another PayPalm account.</p>
+            </div>
+
+            <div class="transfer-layout">
+                <section class="transfer-form-card">
+                    <div class="form-heading">
+                        <h2>Transfer Details</h2>
+                        <p>Enter the recipient's PayPalm account information.</p>
+                    </div>
+
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="recipient">Recipient's Phone Number</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-phone"></i>
+                                <input type="tel" id="recipient" name="recipient" placeholder="Enter registered phone number" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="amount">Amount</label>
+                            <div class="input-wrapper amount-input">
+                                <span class="currency">₦</span>
+                                <input type="number" id="amount" name="amount" placeholder="0.00" min="1" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="narration">Narration <span>(Optional)</span></label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-pen"></i>
+                                <input type="text" id="narration" name="narration" placeholder="What is this transfer for?">
+                            </div>
+                        </div>
+
+                        <div class="recipient-notice">
+                            <i class="fas fa-user-check"></i>
+                            <div>
+                                <strong>Recipient Information</strong>
+                                <p>The recipient's name will appear after account verification.</p>
+                            </div>
+                        </div>
+
+                        <div class="transfer-notice">
+                            <i class="fas fa-shield-halved"></i>
+                            <p>Your transfers are protected with PayPalm security.</p>
+                        </div>
+
+                        <button type="submit" class="continue-button">Continue <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </section>
+
+                <aside class="transfer-sidebar">
+                    <div class="balance-box">
+                        <p>Available Balance</p>
+                        <h2>₦250,000.00</h2>
+                        <span>PayPalm Wallet</span>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-circle-info"></i></div>
+                        <h3>Why transfer with PayPalm?</h3>
+                        <ul>
+                            <li>Send money to PayPalm users.</li>
+                            <li>Simple and convenient transfers.</li>
+                            <li>Review recipient details before proceeding.</li>
+                        </ul>
+                    </div>
+
+                    <div class="support-card">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <h3>Need assistance?</h3>
+                            <p>Our support team is available to help.</p>
+                            <a href="#">Contact Support <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <footer class="page-footer">2026 PayPalm. Simple banking. Smarter living.</footer>
+        </main>
+    </div>
+
+</body>
+</html>

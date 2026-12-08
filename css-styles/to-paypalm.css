@@ -1,0 +1,386 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --primary: #087D50;
+    --secondary: #0AA66A;
+    --light: #E8F7EF;
+    --dark: #17241D;
+    --text: #68766E;
+    --white: #FFFFFF;
+    --background: #F7FAF8;
+}
+
+body {
+    background: var(--background);
+    color: var(--dark);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.transfer-page {
+    min-height: 100vh;
+}
+
+.transfer-header {
+    height: 80px;
+    background: var(--white);
+    border-bottom: 1px solid #E8EEE9;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.back-button {
+    width: 42px;
+    height: 42px;
+    background: var(--light);
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.help-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.transfer-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading-icon {
+    width: 65px;
+    height: 65px;
+    background: var(--light);
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    border-radius: 20px;
+    font-size: 27px;
+    margin: 0 auto 15px;
+}
+
+.page-heading h1 {
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.page-heading p {
+    color: var(--text);
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.transfer-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.transfer-form-card {
+    background: var(--white);
+    border: 1px solid #E8EEE9;
+    border-radius: 17px;
+    padding: 30px;
+}
+
+.form-heading {
+    margin-bottom: 28px;
+}
+
+.form-heading h2 {
+    font-size: 19px;
+}
+
+.form-heading p {
+    font-size: 12px;
+    color: var(--text);
+    margin-top: 5px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group label span {
+    color: #9AA69E;
+    font-weight: 400;
+}
+
+.input-wrapper {
+    height: 53px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 15px;
+    border: 1px solid #E2EAE4;
+    border-radius: 10px;
+    color: #829087;
+}
+
+.input-wrapper:focus-within {
+    border-color: var(--primary);
+}
+
+.input-wrapper input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--dark);
+    font-size: 12px;
+}
+
+.input-wrapper input::placeholder {
+    color: #A3AEA6;
+}
+
+.amount-input .currency {
+    color: var(--primary);
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.recipient-notice {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px;
+    background: #F5F9F6;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.recipient-notice > i {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: var(--light);
+    color: var(--primary);
+    border-radius: 10px;
+}
+
+.recipient-notice strong {
+    font-size: 11px;
+}
+
+.recipient-notice p {
+    font-size: 10px;
+    color: var(--text);
+    margin-top: 4px;
+}
+
+.transfer-notice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #F0F8F3;
+    padding: 13px;
+    border-radius: 9px;
+    color: var(--primary);
+    margin: 25px 0;
+}
+
+.transfer-notice p {
+    font-size: 10px;
+}
+
+.continue-button {
+    width: 100%;
+    height: 53px;
+    background: var(--primary);
+    border: none;
+    color: var(--white);
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.continue-button:hover {
+    background: #066640;
+}
+
+.continue-button i {
+    margin-left: 8px;
+}
+
+.transfer-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.balance-box {
+    background: linear-gradient(120deg, #087D50, #0AA66A);
+    padding: 25px;
+    border-radius: 15px;
+    color: var(--white);
+}
+
+.balance-box p {
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+.balance-box h2 {
+    font-size: 26px;
+    margin: 10px 0 5px;
+}
+
+.balance-box span {
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.info-card {
+    background: var(--white);
+    border: 1px solid #E8EEE9;
+    border-radius: 15px;
+    padding: 23px;
+}
+
+.info-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background: var(--light);
+    color: var(--primary);
+    border-radius: 11px;
+    margin-bottom: 13px;
+}
+
+.info-card h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.info-card ul {
+    padding-left: 17px;
+}
+
+.info-card li {
+    color: var(--text);
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.support-card {
+    display: flex;
+    gap: 15px;
+    background: #EFF8F2;
+    border-radius: 14px;
+    padding: 20px;
+    color: var(--primary);
+}
+
+.support-card > i {
+    font-size: 24px;
+}
+
+.support-card h3 {
+    font-size: 13px;
+}
+
+.support-card p {
+    font-size: 10px;
+    color: var(--text);
+    margin: 5px 0 10px;
+}
+
+.support-card a {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.page-footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #9AA69E;
+    font-size: 11px;
+}
+
+@media (max-width: 750px) {
+    .transfer-header {
+        height: 70px;
+        padding: 0 18px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .transfer-container {
+        padding: 30px 16px;
+    }
+
+    .page-heading h1 {
+        font-size: 23px;
+    }
+
+    .transfer-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .transfer-form-card {
+        padding: 22px 17px;
+    }
+
+    .balance-box h2 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 380px) {
+    .help-button span {
+        display: none;
+    }
+
+    .transfer-form-card {
+        padding: 20px 13px;
+    }
+}
